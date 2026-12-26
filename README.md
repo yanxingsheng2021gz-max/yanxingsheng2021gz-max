@@ -2,11 +2,11 @@
 
 **Hotel event operations · Human–AI collaboration** · [ORCID](https://orcid.org/0009-0000-8829-344X)
 
-I am starting a PhD in Tourism Management (Convention and Exhibition Management) at **Macau University of Science and Technology** in January 2027. My research asks when AI in event planning gives hotel staff more control over their work, when it adds technostress, and when it does both—focusing on high-end hotels and integrated resorts in Macao.
+I’m due to start a PhD in Tourism Management (MICE Management) at **Macau University of Science and Technology** in January 2027. I plan to study when using AI in event planning gives hotel staff more control over their work, when it creates technostress, and when it does both. My focus is on high-end hotels and integrated resorts in Macao.
 
-My MSc dissertation in International Hotel Management at the **University of Surrey** examined guests’ acceptance of AI in luxury hotels in China. Working on the floor shifted my attention to the people behind the scenes.
+My MSc research in International Hotel Management at the **University of Surrey** focused on guests’ acceptance of AI in luxury hotels in China. Working in hotels shifted my attention to the people behind the scenes.
 
-I joined **Marriott International’s Voyager programme** in Guangzhou and moved from banquet coordination into event sales in Wuhan. I turned client requests into banquet event orders, built a low-cost way to share past event cases with clients, and used AI to explore potential sales leads—learning first-hand where lightweight tools actually help and where frontline judgement still carries the risk.
+I joined **Marriott International’s Voyager programme** in Guangzhou and moved from banquet coordination into event sales in Wuhan. I turned client requests into banquet event orders, introduced a low-cost way to share past event examples with clients, and used AI to explore potential sales leads—learning first-hand where lightweight tools actually help and where frontline judgement still carries the risk.
 
 ## One booking, three questions
 
